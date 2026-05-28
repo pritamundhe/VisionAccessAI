@@ -1,0 +1,10 @@
+numpy
+pandas
+librosa
+soundfile
+scikit-learn
+joblib
+matplotlib
+noisereduce
+streamlit
+tensorflow   # only if you want DL model
